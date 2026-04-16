@@ -1,0 +1,7 @@
+{
+  "name": "The Design Hub - Furniture Mall Designer Portal",
+  "description": "A comprehensive portal for interior designers to manage purchases, track invoices across multiple brands, and earn rewards within a luxury furniture mall ecosystem.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
